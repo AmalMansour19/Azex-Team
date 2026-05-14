@@ -1,0 +1,108 @@
+/* TRACKS PROJECT CSS */
+
+
+body{
+    font-family: 'Poppins', sans-serif;
+    /* background: linear-gradient(135deg, #0a192f, #1d2671); */
+    background:#f4f6ff; 
+    margin:0;
+    padding:40px;
+}
+
+#track-title{
+    text-align:center;
+    color:rgb(22, 21, 21);
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+/* .projects-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+} */
+
+/* .projects-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+} */
+
+
+.projects-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+}
+
+.projects-container{
+    justify-items: center;
+}
+
+/* .project-card{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    cursor:pointer;
+    transition:.2s;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+} */
+
+.project-card{
+    background:white;
+    border-radius:12px;
+    padding:10px;
+    cursor:pointer;
+    transition:0.25s;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+.project-card{
+    width: fit-content;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+/* .project-card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:6px;
+} */
+
+.project-card img{
+    width:100%;
+    height:130px; /* كانت 160-170 */
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.project-card h3{
+    margin:10px 0 5px 0;
+}
+
+.project-card p{
+    font-size:14px;
+    color:#555;
+}
+
+
+
+/* tablet */
+
+@media (max-width:900px){
+    .projects-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* mobile */
+
+@media (max-width:500px){
+    .projects-container{
+        grid-template-columns:1fr;
+    }
+}

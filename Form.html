@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Submit Project</title>
+
+<style>
+/* BODY BACKGROUND */
+body {
+    background:#e5ecf7;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #0d6efd, #3385ff);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+
+/* FORM CARD */
+.form-card {
+    border-radius: 25px;
+    padding: 35px;
+    background: linear-gradient(145deg, #ffffff, #f0f4ff);
+    border: 1px solid #dee2e6;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* TRACK CARDS */
+.card-track {
+    border-radius: 12px;
+    padding: 12px 22px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #0d6efd;
+    background: white;
+    text-align: center;
+}
+
+.card-track:hover, .btn-check:checked + .card-track {
+    background: linear-gradient(90deg, #0d6efd, #6610f2);
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}
+
+/* LABELS */
+label {
+    font-weight: 500;
+}
+
+/* SUBMIT BUTTON */
+.btn-primary {
+    background: linear-gradient(90deg, #0d6efd, #6610f2);
+    border: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #6610f2, #0d6efd);
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .form-card { padding: 25px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <h1>Submit Your Project 🚀</h1>
+        <p>Join our innovation program and showcase your idea to mentors</p>
+    </div>
+</section>
+
+<!-- MAIN SECTION -->
+<div class="container py-5">
+    <div class="row g-4">
+
+        <!-- LEFT SIDE -->
+        <div class="col-md-4">
+            <div class="card shadow-sm p-4 h-100">
+                <h4 class="mb-3">Application Info</h4>
+                <ul class="list-unstyled">
+                    <li class="mb-2">✔ Fill the form carefully</li>
+                    <li class="mb-2">✔ Add team information</li>
+                    <li class="mb-2">✔ Describe your project idea</li>
+                    <li class="mb-2">✔ Submit your application</li>
+                </ul>
+                <hr>
+                <h5>Tracks</h5>
+                <ul>
+                    <li>MECHANICAL</li>
+                    <li>ARCHITECTURE</li>
+                    <li>POWER</li>
+                    <li>SOFTWARE</li>
+                    <li>EMBEDDED</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- FORM RIGHT SIDE -->
+        <div class="col-md-8">
+            <div class="form-card">
+                <form>
+
+                    <!-- TEAM INFO -->
+                    <h4 class="mb-3">Team Information</h4>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label">University</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">College</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Department</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">School (Junior Projects)</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Team Name</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Number of Members</label>
+                            <input type="number" min="1" class="form-control">
+                        </div>
+                    </div>
+
+                    <!-- LEADER -->
+                    <h4 class="mb-3">Team Leader</h4>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <label class="form-label">Leader Name</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Leader Email</label>
+                            <input type="email" class="form-control">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Leader Phone</label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+
+                    <!-- MEMBER -->
+                    <h4 class="mb-3">Team Member</h4>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <label class="form-label">Member Name</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Member Email</label>
+                            <input type="email" class="form-control">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Member Phone</label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+
+                    <!-- PROJECT -->
+                    <h4 class="mb-3">Project Information</h4>
+                    <div class="mb-3">
+                        <label class="form-label">Project Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <!-- TRACKS AS CARDS -->
+                    <div class="mb-3">
+                        <label class="form-label">Project Track</label>
+                        <div class="d-flex flex-wrap gap-2 mt-2">
+                            <input type="radio" class="btn-check" name="track" id="mechanical" autocomplete="off">
+                            <label class="btn card-track" for="mechanical">MECHANICAL</label>
+
+                            <input type="radio" class="btn-check" name="track" id="architecture" autocomplete="off">
+                            <label class="btn card-track" for="architecture">ARCHITECTURE</label>
+
+                            <input type="radio" class="btn-check" name="track" id="power" autocomplete="off">
+                            <label class="btn card-track" for="power">POWER</label>
+
+                            <input type="radio" class="btn-check" name="track" id="software" autocomplete="off">
+                            <label class="btn card-track" for="software">SOFTWARE</label>
+
+                            <input type="radio" class="btn-check" name="track" id="embedded" autocomplete="off">
+                            <label class="btn card-track" for="embedded">EMBEDDED</label>
+                        </div>
+                        <small class="text-muted">Choose the track that best fits your project</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Project Idea</label>
+                        <textarea class="form-control" rows="3"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Project Progress</label>
+                        <textarea class="form-control" rows="3"></textarea>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Need Technical Support?</label>
+                        <select class="form-select">
+                            <option>Yes</option>
+                            <option>No</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary w-100 py-2">Submit Project</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
